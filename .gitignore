@@ -1,0 +1,101 @@
+# Byte Healthcare Project
+
+## Description
+This project consists of a backend built with Django and a frontend built with React. It is designed to manage healthcare-related data and provide a user-friendly interface for healthcare professionals and patients.
+
+## Project Structure
+
+### Backend
+- **Framework**: Django
+- **Directory**: `Backend/healthcare_backend`
+- **Virtual Environment**: `myenv`
+- **Dependencies**: Listed in `requirements.txt`
+
+### Frontend
+- **Framework**: React
+- **Directory**: `Frontend/healthcare_frontend`
+- **Dependencies**: Listed in `package.json`
+
+## Setup Instructions
+
+### Backend
+1. Navigate to the backend directory:
+   ```bash
+   cd Backend/healthcare_backend
+   ```
+2. Activate the virtual environment:
+   ```bash
+   myenv\Scripts\activate
+   ```
+3. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+4. Run the development server:
+   ```bash
+   python manage.py runserver
+   ```
+
+### Frontend
+1. Navigate to the frontend directory:
+   ```bash
+   cd Frontend/healthcare_frontend
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the development server:
+   ```bash
+   npm start
+   ```
+
+## Contributing
+1. Fork the repository.
+2. Create a new branch for your feature:
+   ```bash
+   git checkout -b feature-name
+   ```
+3. Commit your changes:
+   ```bash
+   git commit -m "Add feature description"
+   ```
+4. Push to the branch:
+   ```bash
+   git push origin feature-name
+   ```
+5. Create a pull request.
+
+## License
+This project is licensed under the MIT License.
+
+# Ignore Python virtual environment
+myenv/
+
+# Ignore Django migration files
+**/migrations/*
+!**/migrations/__init__.py
+
+# Ignore compiled Python files
+**/__pycache__/
+*.py[cod]
+
+# Ignore environment variables and secrets
+.env
+
+# Ignore node_modules for frontend
+Frontend/healthcare_frontend/node_modules/
+
+# Ignore build files
+Frontend/healthcare_frontend/build/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore logs
+*.log
+
+# Ignore IDE-specific files
+.vscode/
+.idea/
